@@ -1,0 +1,98 @@
+CDC PLACES Health Dashboard — Demo Script
+==========================================
+Posit Demo | Author: Raj Ravi
+
+
+OPENING (30 seconds)
+---------------------
+"What I'm about to show you is a fully interactive health dashboard that pulls live data directly
+from the CDC — no downloads, no spreadsheets, no manual updates. Every number you see is coming
+straight from the government's public health database in real time. And the entire thing was built
+in R using a framework called Shiny, in a single file."
+
+
+WHAT IS SHINY? (1 minute)
+--------------------------
+"So — what is Shiny? Think of it this way: normally, R is a tool that data scientists use to crunch
+numbers and build charts. The results stay on your screen and nobody else can see them. Shiny changes
+that completely.
+
+Shiny lets you take your R code and turn it into a live website — one that anyone can open in a
+browser, click around in, and explore on their own — no coding required, no installation, nothing.
+You go from data analysis to a shareable web app without ever leaving R.
+
+What makes it special is something called reactivity. Everything in the app is connected. When you
+change a dropdown — the map updates, the charts update, the numbers update — all at the same time,
+automatically. It feels like magic, but it's just R."
+
+
+TAB 1: EXPLORE (2 minutes — main demo)
+---------------------------------------
+"This is the heart of the app. On the left, I have three filters: Health Category, Health Measure,
+and State. These are your controls.
+
+Right now we're looking at Obesity among adults, across every county in the United States. The map
+is color-coded — the darker the red, the higher the obesity rate in that county. You can immediately
+see geographic patterns that would take hours to spot in a spreadsheet.
+
+At the top, I have four summary cards — the national average, the state average once I pick a state,
+the highest county in the country, and the lowest. These update the instant I change anything.
+
+If I click on any county on the map, I get a popup with the exact prevalence rate, the confidence
+interval, and the population. That's real CDC data, right there, on demand.
+
+Now watch what happens when I switch the measure to something else — say, Diabetes. [change measure]
+The entire app refreshes. New map, new numbers, new rankings. I didn't write a new app. I wrote one
+app that adapts to whatever question you're asking.
+
+And if I filter by state — let's pick Texas — [change state] the map zooms in automatically, the
+state average card activates, and the county rankings on the right now show only Texas counties.
+The chart on the right shows the highest and lowest counties in the state side by side."
+
+
+TAB 2: COMPARE STATES (1 minute)
+----------------------------------
+"This tab zooms out to the big picture. Every state in the US, ranked left to right from lowest to
+highest prevalence. The color gradient makes it immediately obvious which states are outliers.
+
+That dashed blue line across the chart? That's the national average. Any bar above it is above
+average for this health measure. Hover over any bar and you get the exact number and how many
+counties were included.
+
+This kind of visualization — where you can instantly compare all 50 states on any health metric —
+would take a significant amount of time to build manually. With Shiny, it updates automatically
+every time the user picks a different measure."
+
+
+TAB 3: ABOUT (30 seconds)
+--------------------------
+"Finally, the About tab gives context — what is CDC PLACES, where does the data come from, and what
+tools were used to build this. Transparency is important, especially with public health data. The
+audience knows exactly what they're looking at and where it came from."
+
+
+CLOSING (45 seconds)
+---------------------
+"So to recap what this demonstrates:
+
+- Live data — it's not a static dashboard. It's pulling fresh data from the CDC every time a new
+  measure is selected.
+- Interactivity — a non-technical person can explore this completely on their own. They don't need
+  to know R, they don't need to run any code.
+- Speed to build — this entire app — the map, the charts, the filters, the layout — was written in
+  a single R file.
+- Deployable anywhere — this can be published to Posit Connect and shared with a link. Anyone in
+  your organization can open it in a browser.
+
+That's the power of Shiny. You take the analytical work your data team is already doing in R — and
+you give it a front door that anyone can walk through."
+
+
+KEY STATS (if asked)
+---------------------
+- 3,000+ U.S. counties in the dataset
+- 40+ health measures across 5 categories
+- Data from the 2023 CDC PLACES release, sourced from the Behavioral Risk Factor Surveillance
+  System (BRFSS)
+- App fetches data via the Socrata Open Data API — the same API powering hundreds of government
+  data portals
